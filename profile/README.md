@@ -6,7 +6,7 @@
 
 Eclipse Canon-C is a project for building C software on a **verified base layer**. The base layer, [Canon-C](https://github.com/eclipse-canon-c/Canon-C), is a header-only C99 library of primitives for explicit memory and error management — overflow-checked arithmetic, slices, arenas and pools, region lifetimes, `option`/`result` types, and containers — with ACSL contracts throughout, verified with Frama-C/WP. Everything else in this organisation is built on it, classified against it, or written about it.
 
-Canon-C is an [Eclipse Foundation](https://projects.eclipse.org/projects/iot.canon-c) project, mentored from the Eclipse ThreadX ecosystem. Code is MIT-licensed; specifications are CC0.
+Canon-C is an [Eclipse Foundation](https://projects.eclipse.org/projects/iot.threadx.canon-c) project, mentored from the Eclipse ThreadX ecosystem. It is licensed under MIT, with AI-generated portions additionally under CC0-1.0.
 
 ## The repositories
 
